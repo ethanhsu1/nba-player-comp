@@ -1,0 +1,7 @@
+nba_api
+pandas
+sqlalchemy>=2.0
+psycopg2-binary
+alembic
+python-dotenv
+pytest
